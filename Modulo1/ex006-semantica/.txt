@@ -1,0 +1,1 @@
+O html é focado em semantica (tags com significado, define o que o conteúdo é). Para forma não se usa Html e sim CSS, pois o CSS é focado em formas e estilo (define como ele aparece, incluindo as formas).
