@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midias em HTML5</title>
+</head>
+<body>
+    <h1>Imagem dinamica</h1>
+    <p>Tente abrir esse site em vários dispositivos diferentes, ou simplesmente aumente e diminua o tamanho do seu navegador</p>
+
+    <picture>
+        <source media="(max-width: 750px)" srcset="img/fotop.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="img/fotom.png" type="image/png">
+        <img src="img/fotog.png" alt="#">
+
+        <!-- A base é a imagem padrão que queremos carregar (fotog) acima dela iremos colocando os source na ordem que irá aparecer se a foto que queremos carregar (fotog) não for do tamanho do dispositivo-->
+    </picture>
+
+    <!-- a tag picture serve para trabalhar com imagens responsivas (imagens que se adptam de acordo com o tamanho da tela do dispositivo)-->
+    <!-- media: define a condição para carregar a imagem, max-width: ### px: a condição será atendida quando a viewport tiver até ### pixels de largura.-->
+    <!--- srcset: indica qual imagem será carregada. type: informa o formato da imagem.-->
+    <!-- o navegador verifica os <source> de cima para baixo. Nesse caso começamos do menor para o maior.-->
+</body>
+</html>
