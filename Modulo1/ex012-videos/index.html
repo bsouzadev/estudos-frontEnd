@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos</title>
+</head>
+<body>
+    <!-- Os padrões mais utilizados e suportados para videos são os formatos mp4 (.mp4 e .m4v), webm e ogv. O ideal é que tenhamos varios arquivos de varios formatos pois assim o video pode ser aberto em varios navegadores diferentes.-->
+    <h1>Inserindo videos hospedados localmente</h1>
+    <p>Este video está hospedado no meu própio servidor</p>
+    
+    <video controls width="400px">
+        <source src="midia/meu-video.m4v" type="video/m4v">
+        <source src="midia/meu-video.mp4" type="video/mp4">
+        <source src="midia/meu-video.ogv" type="video/ogg">
+        <source src="midia/meu-video.webm" type="video/webm">
+        <p>Seu navegador não tem compatibilidade com reprodução de videos.</p>
+        
+        <!-- width é largura
+            height é altura 
+        -->
+    </video>
+</body>
+</html>
