@@ -1,4 +1,4 @@
-Sites para achar paletas de cores: (lembrando que o branco e preto sempre tem que estar presentes em nosso site)
+Sites para achar paletas de cores: (lembrando que o branco e preto sempre tem que estar presentes em nosso site, e que uma paleta de cores tem que ter de 3 a 5 cores)
 
 - Adobe Color
 - Paletton.com
