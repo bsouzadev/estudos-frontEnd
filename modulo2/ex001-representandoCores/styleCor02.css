@@ -1,0 +1,33 @@
+@charset "UTF-8"; /* Regra para não ter problemas com caracteres especiais dentro da CSS */
+
+*{  
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: linear-gradient(to right, #4F3815, #8F5601);
+}
+
+main{
+    background-color: white;
+    width: 600px; /*Largura*/
+    padding: 10px;
+    box-shadow: 5px 5px 15px black;
+    margin: auto;
+    border-radius: 20px;
+}
+
+h1{
+    color: #00508F;
+    text-align: center;
+    text-shadow: 1px 1px 2px #014e8a;
+;
+}
+
+h2{
+    color: #14293A;
+}
+
+p{
+    text-align: justify;
+}
