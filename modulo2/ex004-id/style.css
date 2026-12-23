@@ -1,6 +1,12 @@
 /* 
     Em HTML é id = em CSS é #
     Em HTML é class = em CSS é .
+
+    Dentro do HTML só se pode ter um elemento com ID (O id é unico por elemento, não podemos ter varios elementos com o mesmo ID).
+
+    Dentro do HTML podemos ter uma classe, e com isso podemos ter varios elementos com a mesma classe.
+
+    *Podemos atribuir em um mesmo elemento duas classes diferentes, basta no campo class colocar os dois nomes das classes separados por espaço. E podemos colocar ID e class no mesmo elemento.
 */
 
 
@@ -19,4 +25,16 @@ h1{
 
 h2{
     color: rgba(48, 42, 34, 0.897);
+}
+
+.basico{
+    color: rgba(102, 153, 27, 0.705);
+}
+
+.intermediario{
+    color: rgba(145, 145, 0, 0.795);
+}
+
+.avancado{
+    color: rgba(255, 0, 0, 0.575);
 }
