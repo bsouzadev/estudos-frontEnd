@@ -1,0 +1,22 @@
+/* 
+    Em HTML é id = em CSS é #
+    Em HTML é class = em CSS é .
+*/
+
+
+body{
+    background-color: rgba(222, 184, 135, 0.233);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h1{
+    color: rgb(134, 111, 81);
+}
+
+#principal{
+    text-align: center;
+}
+
+h2{
+    color: rgba(48, 42, 34, 0.897);
+}
