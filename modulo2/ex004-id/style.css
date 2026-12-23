@@ -38,3 +38,14 @@ h2{
 .avancado{
     color: rgba(255, 0, 0, 0.575);
 }
+
+
+/* 
+    Ordem prioriodade CSS:
+    1. Estilo inline (direto na tag HTML, ex: <p style="color: red">)
+    2. id (#destaque):
+    3. class (.texto-azul):
+    4. Tag HTML (p, h1, div):
+    
+    Se dois seletores tem o mesmo peso (dado seletores por id, class...) vence quem foi escrito por ultimo no CSS.
+*/
