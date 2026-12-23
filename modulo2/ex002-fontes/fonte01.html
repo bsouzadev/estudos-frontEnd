@@ -22,10 +22,21 @@
             16px geralmente = 1em.
             Para o fonte size iremos usar: px e em (melhor usar em porque ela trabalha com porcentagem do tamanho da fonte padrão, isso é bom para o site ser compatível com vários tamanhos de tela).
             */
+
+            font-size: 1em; /* Tamanho da fonte*/
+            font-weight: bolder; /* Peso da fonte. Temos lighter, normal, bold, bolder. Podemos usar os numeros de 100 - 900*/
+            font-style: italic; /* Estilo da fonte*/
+            text-decoration: underline; /* Sublinhado*/
         }
 
-        h1, h2{
-            font-family: 'Times New Roman', Times, serif;
+        h1{
+            /* font-family: 'Work Sans', sans-serif;
+            font-weight: bolder;
+            font-size: 3em;
+            font-style: italic;
+            Podemos simplificar essas 4 linhas através de um shorthand com a tag font, seguir essa ordem: font-style -> font-weight -> font-size -> font-family */
+            
+            font: italic bolder 3em 'Work Sans', sans-serif;
         }
     </style>
 </head>
