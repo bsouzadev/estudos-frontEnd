@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+        a{
+            color: red;
+            text-decoration: none; /* Tirando o sublinhado dos links*/
+            font-weight: bold;
+        }
+
+        a:visited{ /* Quando algum dos links forem visitados, acontecerá algo.*/
+            color: darkred;
+        }
+
+        a:hover{ /* Quando passarmos o mouse sobre algum link irá acontecer algo.*/
+            text-decoration: underline; /* Deixa o texto sublinhado*/
+            color: black;
+        }
+        
+        a:active{ /* Quando clicarmos no link irá acontecer algo.*/
+            color: yellow;
+        }
+
+        /* Pseudo Elementos podem agir nas classes, elementos e ids. Servem para estilizar um pedaço específico de um elemento ou adicionar detalhes visuais antes/depois dele sem precisar sujar o HTML com tags extras. Exemplo:*/
+
+        .especial::before{ /* Antes de todos os links iremos adicionar um detalhe visual*/
+            content: '→';
+        }
+
+        .especial::after{ /* Depois de todos os links iremos adicionar um detalhe visual*/
+            content: '←';
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a href="https://gustavoguanabara.github.io">Repositorio Github</a></li>
+        <li><a href="https://youtube.com/cursoemvideo/" class="especial">Canal do Youtube</a></li>
+        <li><a href="https://www.cursoemvideo.com">Site do CursoemVideo</a></li>
+    </ul>
+</body>
+</html>
