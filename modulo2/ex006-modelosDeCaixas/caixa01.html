@@ -5,11 +5,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modelo de Caixas</title>
     <style>
-        h1{
+        h1{ /* Elemento do tipo box-level */
+            /* Podemos transformar um elemento do tipo box-level para inline-level e vice-versa, através do comando display */
+
             background-color: lightblue;
             height: 300px;
             width: 300px;
-            border-width: 10px; /*Largura da borda*/
+
+            /*
+            border-width: 10px; Largura da borda
+            border-style: solid;
+            border-color: red;
+            */
+            border: 10px solid red;
+
+            /*
+            padding-top: 10px;
+            padding-right: 10px;
+            padding-bottom: 10px;
+            padding-left: 10px;
+            */
+            padding: 10px 10px 10px 10px; /* Como é tudo igual basta informar uma vez só o numero 10px */
+
+            /* margin: auto; Centraliza horizontalmente a caixa, aplica auto nas quatro direções */
+
+            /*
+            margin-top: 20px;
+            margin-right: 20px;
+            margin-bottom: 40px;
+            margin-left: 20px;
+            */
+            margin: 20px 20px 40px 20px;
+            /*
+            Se quisermos centralizar a margem da direita e da esquerda e deixar um valor de margem especifico para cima e baixo fazemos: margin: 20px auto 40px auto; 
+            margin: 2px 20px = margem cima e baixo = 2px e margem esq e dir = 20px.
+            */
+
+            /*
+            outline-width: 5px;
+            outline-style: dashed;
+            outline-color: blueviolet;
+            */
+            outline: 5px dashed blueviolet;
+        }
+
+        a{ /* Elemento do tipo inline-level */
+            border-width: 10px;
             border-style: solid;
             border-color: red;
 
@@ -19,11 +60,9 @@
             padding-left: 10px;
         }
 
-        a{
-            border-width: 10px;
-            border-style: solid;
-            border-color: red;
-        }
+        /*
+        Auto deixa o navegador calcular automaticamente o espaço disponível. Quando usado nas margens esquerda e direita de uma caixa com largura definida, ele permite centralizá-la horizontalmente.
+        */
     </style>
 </head>
 <body>
