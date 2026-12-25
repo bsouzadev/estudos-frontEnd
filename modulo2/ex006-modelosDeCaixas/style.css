@@ -12,7 +12,7 @@ header{
 nav{
     background-color: #3541427c;
     padding: 2px;
-    box-shadow: 1px 1px 1px black ; /* Sombra de caixa */
+    box-shadow: 1px 1px 1px black ; /* Sombra da caixa */
 }
 
 header > h1 {
@@ -30,6 +30,7 @@ main{
     background-color: #647B7D;
     margin-top: 10px;
     padding: 10px;
+    border-radius: 10px; /* Raio (arredondamento) da borda */
 }
 
 section > article{
@@ -47,4 +48,12 @@ footer{
 
 footer > p {
     margin: 0px;
+}
+
+#bola{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 50%;
 }
