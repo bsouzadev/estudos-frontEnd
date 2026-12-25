@@ -1,0 +1,18 @@
+Modelo de caixas (Box model)
+
+Modelo de caixas é aplicado ao CSS e HTML. Em html tudo o que é exibido na tela é exibido em forma de caixa (podemos ter uma caixa dentro da outra, isso se chama aninhamento).
+
+Se temos um <h1>oi</h1> quando formatamos o h1 com a css estamos configurando a caixa que está exibindo esse elemento. Uma caixa tem um tamanho e ele é especifcado através de duas medidas importantes: Height (Altura) e Width (Largura).
+
+Podemos traçar uma linha (borda) em volta do conteudo da caixa com o comando border. 
+
+Podemos deixar a borda distante do conteudo através do comando padding.
+
+Podemos colocar um espaçamento do lado de fora da nossa caixa (isso evita que duas bordas de duas caixas se sobrepoem) através do comando margin.
+
+Podemos fazer um outro tracejado fora da borda e dentro do espaço da margem através do comando outline.
+
+Existem dois tipos de caixas:
+Box-level: É uma caixa que sempre começa em uma nova linha, ocupa toda a largura disponível e faz com que o próximo elemento comece na linha de baixo.
+
+Inline-level: É uma caixa que não começa em uma nova linha. Ela fica ao lado de outros elementos, ocupa apenas o espaço necessário para seu conteúdo e permite que os próximos elementos continuem na mesma linha.
