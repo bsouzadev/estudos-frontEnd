@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Responsividade</title>
+    <style>
+        /*
+        width: 100% - Significa que tentará ocupar 100% da largura disponível do elemento pai.
+        max-width: 900px; - Elemento poderá crescer até 900px, mas nunca ultrapassará esse tamanho.
+        margin: auto; - Deixa o navegador calcular automaticamente as margens. Isso centraliza o elemento horizontalmente.
+
+        */ 
+        body {
+            background-color: grey;
+        }
+
+        main{
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+
+            
+            min-width: 300px; /* tamanho minimo de largura de 300px */
+            max-width: 800px; /* main pode crescer até um tamanho maximo de largura de 800px */
+            margin: auto; /* Margens laterais automaticas, elemento fica centralizado pois definimos uma lagura*/
+        }
+
+        img{
+            width: 100%; /* A imagem deve ocupar 100% da largura disponível do elemento que a contém (No caso a main). */
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+
+        <h1>Testando Responsividade</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquid suscipit voluptatibus minus quod quis in
+            unde esse mollitia tenetur error eligendi sit laborum, inventore perspiciatis iure ipsa cupiditate labore?
+            Labore! Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui aliquam necessitatibus autem
+            recusandae, alias in, ex, fugit accusamus sit illum esse? Deserunt similique sequi necessitatibus iusto sit,
+            quis beatae! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid beatae possimus, facere
+            dicta, itaque, adipisci culpa quia natus saepe libero aperiam eius harum officiis maxime! Tempore nulla
+            labore mollitia veritatis!
+        </p>
+
+        <picture>
+            <source media="(max-width: 700px)" srcset="irina-blok-pq.jpg" type="image/png" class="img-2">
+            <img src="irina-blok.jpg" alt="#" class="img-2">
+        </picture>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquid suscipit voluptatibus minus quod quis in
+            unde esse mollitia tenetur error eligendi sit laborum, inventore perspiciatis iure ipsa cupiditate labore?
+            Labore! Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui aliquam necessitatibus autem
+            recusandae, alias in, ex, fugit accusamus sit illum esse? Deserunt similique sequi necessitatibus iusto sit,
+            quis beatae! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid beatae possimus, facere
+            dicta, itaque, adipisci culpa quia natus saepe libero aperiam eius harum officiis maxime! Tempore nulla
+            labore mollitia veritatis!
+        </p>
+    </main>
+</body>
+
+</html>
