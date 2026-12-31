@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de imagem de fundo</title>
+    <style>
+
+        body{
+            background-image: url(img/wallpaper001.jpg);
+        }
+
+        .quadrado{
+            display: inline-block; /* Deixa elas uma do lado da outra */
+            border: 1px solid black;
+            border-radius: 10px;
+            background-color: lightcyan;
+            width: 300px;
+            height: 300px;
+        }
+
+        /* Meneiras de configurar o fundo: */
+        #q1{
+            background-color: skyblue;
+        }
+
+        #q2{
+            background-image: linear-gradient(to bottom, yellow, red);
+        }
+
+        #q3{
+            background-image: url(img/pattern001.png); /* Colocando uma imagem de fundo. */
+        }
+
+        /* Todo elemendo de caixa podem receber uma imagem de fundo (as vezes é nescessario dar um display block se o elemento for display inline), e ela é feita através da declaração: background-image: url() */
+    </style>
+</head>
+<body>
+    <div class="quadrado" id="q1">
+
+    </div>
+    <div class="quadrado" id="q2">
+
+    </div>
+    <div class="quadrado" id="q3">
+
+    </div>
+</body>
+</html>
